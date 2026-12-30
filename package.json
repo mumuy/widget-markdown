@@ -40,7 +40,8 @@
     },
     "scripts": {
         "build": "rollup -c",
-        "watch": "rollup -wc"
+        "watch": "rollup -wc",
+        "prepare": "npm run build"
     },
     "homepage": "https://passer-by.com/widget-markdown/",
     "directories": {},

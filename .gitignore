@@ -6,3 +6,7 @@ node_modules/*
 /node_modules
 
 pnpm-lock.yaml
+package-lock.json
+
+# 压缩产物改由 GitHub Actions 构建，不再提交仓库
+dist
